@@ -1,0 +1,31 @@
+.popplate-panel{max-width:860px}
+.popplate-js .popplate-panel{display:none}
+.popplate-js .popplate-panel.is-active{display:block}
+.popplate-tabs{margin-top:14px}
+.popplate-tabs .nav-tab{cursor:pointer}
+.popplate-tabs .nav-tab[data-tab="pro"]{background:#fff3cd;border-color:#e0c36a;color:#614d00}
+#popplate-prev-stage{max-width:560px;background:#fff;border:1px solid #c3c4c7;border-radius:6px;margin:16px 0 4px}
+#popplate-prev-wrap{padding:56px 44px;border-radius:6px;background:rgba(0,0,0,.6)}
+#popplate-prev-box{position:relative;max-width:360px;margin:0 auto}
+#popplate-prev-content{overflow:hidden}
+.popplate-prev-form{background:#2b3a55;color:#fff;padding:24px;text-align:center;font-size:13px}
+.popplate-prev-field{background:#fff;color:#2b3a55;border-radius:30px;padding:10px 16px;margin-bottom:10px;text-align:left}
+.popplate-prev-btn{display:inline-block;background:#fff;color:#2b3a55;border-radius:30px;padding:9px 30px;font-weight:700;letter-spacing:2px}
+#popplate-prev-close{position:absolute;display:flex;align-items:center;justify-content:center;padding:0;border:0;cursor:pointer;z-index:2;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+#popplate-prev-close svg{display:block}
+.popplate-prev-label{margin:14px 0 0;font-weight:600}
+.popplate-pad-label{margin-right:12px;display:inline-block}
+.popplate-missing{color:#b32d2e;display:block;margin-top:4px}
+.popplate-list{list-style:disc;margin-left:20px}
+/* Popup edit screen */
+.popplate-box-tabs{display:flex;gap:4px;border-bottom:1px solid #c3c4c7;margin:4px 0 0}
+.popplate-box-tab{background:#f6f7f7;border:1px solid #c3c4c7;border-bottom:0;border-radius:4px 4px 0 0;padding:8px 14px;cursor:pointer;font-weight:600;margin-bottom:-1px}
+.popplate-box-tab.is-active{background:#fff}
+.popplate-box-panel{display:none}
+.popplate-box-panel.is-active{display:block}
+.popplate-page-search{margin:8px 0 6px;width:100%;max-width:360px}
+.popplate-page-list{max-height:220px;overflow:auto;border:1px solid #dcdcde;padding:6px 10px;max-width:520px;background:#fff}
+.popplate-page-list label{display:block;padding:2px 0}
+.popplate-page-list small{color:#646970}
+.popplate-stats{max-width:420px}
+.column-popplate_opens{width:120px}
